@@ -1,0 +1,1 @@
+V6 Cinematic Edition — substitua apenas app.js e style.css na pasta atual. Preserve config.js, assets e Supabase. Base: V5 enviada anteriormente; alterações locais posteriores em app.js/style.css devem ser reconciliadas. Teste em desktop e celular antes do push.
