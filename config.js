@@ -386,7 +386,10 @@ window.CONFIG = {
       "Tung Tung Cirrose e Tung Tung Device",
       "Músicas feitas por IA (MURURULHO.. É O SUSUPUPU)",
       "Doutora Puta vai fazer doutorado pra ser ninfetinha",
-      "Bonecos do Rematch são iguais ao Leo Metzler"
+      "Bonecos do Rematch são iguais ao Leo Metzler",
+      "Fernandão extremamente apaixonado pelo Bernardino e pela Lorraine",
+      "Família originária do Marcelo Ferro, mãe, vó tio, tia",
+      "Birelio pegar o martelo do Reinhardt no consultório do Dr. Marcello"
     ]
   }
 ]}
